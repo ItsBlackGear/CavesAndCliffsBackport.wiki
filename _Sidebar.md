@@ -1,7 +1,18 @@
-Home
+[Home](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki)
 
-### Blocks
+**Blocks**
+* Dripstone Blocks
 * Amethyst Blocks
+* Raw Blocks
+* Candles
+* Deepslate
+* Glow Lichen
+* Cauldrons
+* Lightning Rod
+* Lush Cave Blocks
+* Powder Snow
+* Tinted Glass
 
-### Items
-* Good Soup
+**Items**
+* Raw Items
+* Spyglass
