@@ -11,12 +11,12 @@ Thanks to all the incredible people who contribute to this mod by translating it
 |    US_EN       |    BlackGear    |
 |    ES_UY       |    Feliixpe     |
 |    ES_AR       |    Feliixpe     |
-|    RU_RU       |    Feliixpe     |
-|    PT_BR       |    Feliixpe     |
-|    ZH_TW       |    Feliixpe     |
-|    DE_DE       |    Feliixpe     |
-|    ES_MX       |    Feliixpe     |
-|    ES_ES       |    OTOIDEඞ     |
+|    RU_RU       |    Kanspirians     |
+|    PT_BR       |    CerbonXD         |
+|    ZH_TW       |    小鋼琴            |
+|    DE_DE       |    スカー藩主        |
+|    ES_MX       |    𝕲𝖆𝖗𝖔𝖚𝖊𝖑𝖈𝖆𝖟𝖆𝖉𝖔𝖗     |
+|    ES_ES       |    OTOIDEඞ          |
 
 ### Development
 
