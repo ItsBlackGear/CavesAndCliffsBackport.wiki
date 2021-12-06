@@ -21,6 +21,11 @@
    * Can be used to craft glow item frames.
    * Can be used to make text glow on signs.
 
+### Music Disc
+   * Added a new music disc from Lena Raine titled "otherside".
+       + Can be found on rare occasions in stronghold corridor chests, or much more rarely in dungeon chests.
+       + Has a blue and green color to the ring area of the disc.
+
 ### Powder Snow Bucket
    * Obtained by using a bucket on powder snow.
    * Can be used to place a powder snow block wherever it is used, or can be used to fill cauldrons with powder snow.
