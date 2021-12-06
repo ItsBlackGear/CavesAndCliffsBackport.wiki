@@ -19,4 +19,4 @@
 **Other**
 * [Compatibilities](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Compatibilities)
 * [Configurations](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Configurations)
-* Frequently Asked Questions
+* [Frequently Asked Questions](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Frequently-Asked-Questions)
