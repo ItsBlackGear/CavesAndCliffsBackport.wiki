@@ -5,7 +5,7 @@
 * [Items](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Additions---Items)
 * [Mobs](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Additions---Mobs)
 * [World Generation](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Additions---World-Generation)
-* Gameplay
+* [Gameplay](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Additions---Gameplay)
 * General
 
 **Changes**
