@@ -204,9 +204,9 @@
    * Thrown tridents break pointed dripstone. They also break when pushed directly or with a block by a piston.
    * Stalagmites break if not attached to something below.
    * Stalagmites hurt entities that fall on top of them more than normal fall damage.
-       + Damage is relative to height: For example, jumping on a stalagmite deals 2 (♥) of damage, and falling from 3 blocks deals 8 (♥♥♥♥) of damage.
+       + Damage is relative to height: For example, jumping on a stalagmite deals 2 (❤️) of damage, and falling from 3 blocks deals 8 (❤️❤️❤️❤️) of damage.
    * Stalactites can fall or break if unsupported, and break apart on impact, hurting entities they fall on.
-       + Damage is relative to height: For example, one falling from 2 blocks deals 2 (♥) of damage, and one falling from 3 blocks deal 4 (♥♥) of damage.
+       + Damage is relative to height: For example, one falling from 2 blocks deals 2 (❤️) of damage, and one falling from 3 blocks deal 4 (❤️❤️) of damage.
        + They drip water or lava into cauldrons if a source block is placed above the stalactite, and gradually fill the cauldron. Water drips even without any water above the block (as does lava in the Nether) but this effect alone does not fill the cauldron.
    * If a stalactite is hanging from a dripstone block with a water source above, it will slowly grow both the stalactite from above and a stalagmite from below.
        + Growth speed is random but very slow; a single growth step can take several in-game days.
