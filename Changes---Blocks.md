@@ -40,3 +40,4 @@
 
 ### Stonecutter
    * Can be used to craft the different copper block variants.
+   * Block of Copper can be converted to 4 Cut Copper using stonecutter.
