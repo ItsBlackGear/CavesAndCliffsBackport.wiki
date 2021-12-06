@@ -18,3 +18,6 @@
 
 ### Better Mineshafts
    * When loaded, it will prevent the generation of the updated mineshafts.
+
+### Terraforged and OTG
+   * Will generate the new mountain biomes by default.
