@@ -1,31 +1,19 @@
 [Home](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki)
 
-**Gameplay**
-* Changes
-* Compatibilities
-* Configs
+**Additions**
+* Blocks
+* Items
+* Mobs
+* Non-mob entities
+* World generation
+* Gameplay
+* General
 
-**Blocks**
-* Dripstone Blocks
-* [Amethyst Blocks](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Amethyst-Blocks)
-* Raw Blocks
-* Candles
-* Deepslate
-* Glow Lichen
-* Cauldrons
-* Lightning Rod
-* Lush Cave Blocks
-* Powder Snow
-* Tinted Glass
-
-**Items**
-* Raw Items
-* Spyglass
-
-**Entities**
-* Axolotl
-* Glow Squid
-* Goat
-
-**World Generation**
-* Amethyst Geodes
+**Changes**
+* Blocks
+* Items
+* Mobs
+* Non-mob entities
+* World generation
+* Gameplay
+* General
