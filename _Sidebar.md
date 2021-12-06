@@ -10,7 +10,7 @@
 
 **Changes**
 * [Blocks](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Changes---Blocks)
-* Items
+* [Items](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Changes---Items)
 * Mobs
 * World generation
 * Gameplay
