@@ -18,5 +18,5 @@
 
 **Other**
 * [Compatibilities](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Compatibilities)
-* Configurations
+* [Configurations](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Configurations)
 * Frequently Asked Questions
