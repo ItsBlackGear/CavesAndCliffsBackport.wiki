@@ -18,11 +18,11 @@ Thanks to all the incredible people who contribute to this mod by translating it
 |    ES_MX       |    Garouelcazador |
 |    ES_ES       |    OTOIDEඞ        |
 
-### Development
+### Supported Versions
 
-|    MC Version    |    Support    |
-| ---------------- | ------------- |
-|    1.18.x        |    Pending    |
-|    1.17.x        |    Pending    |
-|    1.16.x        |    Active     |
-|    1.15.x        |    Dropped    |
+|    Version    |    Support    |
+| ------------- | ------------- |
+|    1.18.x     |    Pending    |
+|    1.17.x     |    Pending    |
+|    1.16.x     |    Active     |
+|    1.15.x     |    Dropped    |
