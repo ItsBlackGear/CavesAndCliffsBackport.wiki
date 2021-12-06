@@ -1,7 +1,7 @@
 [Home](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki)
 
 **Additions**
-* Blocks
+* [Blocks](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Additions---Blocks)
 * Items
 * Mobs
 * Non-mob entities
