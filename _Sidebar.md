@@ -21,7 +21,6 @@
 **Items**
 * Raw Items
 * Spyglass
-* Amethyst Shards
 
 **Entities**
 * Axolotl
