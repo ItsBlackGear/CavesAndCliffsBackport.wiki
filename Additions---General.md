@@ -61,3 +61,5 @@
        + Blocks in this tag turn blocks with a snowy variant below them (like grass) into said snow variant.
    * Added the `stone_ore_replaceables` block tag.
        + Contains stone, granite, diorite, and andesite.
+   * Added the `glow_ink_sacs` entity type tag.
+       + Contains CCB glow ink sacs and UA glowing ink sacs.
