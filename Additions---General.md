@@ -1,3 +1,17 @@
+### Music
+   * Added new music to the Overworld (when playing in survival mode), distributed to the new biomes, and to the main menu.
+
+       + By Lena Raine: "Stand Tall", "Left to Bloom", "One More Day", "Wending" and "Infinite Amethyst":
+           - "Stand Tall" plays in the snowy slopes, jagged peaks, frozen peaks and stony peaks biomes, as well as the menu screen.
+           - "Left to Bloom" plays in the meadow and lush caves biomes, as well as the menu screen.
+           - "One More Day" plays in the meadow, snowy slopes and lush caves biomes, as well as the menu screen.
+           - "Wending" plays in the grove, jagged peaks, stony peaks and dripstone caves biomes, as well as the menu screen.
+           - "Infinite Amethyst" plays in the grove and dripstone caves biomes, as well as the menu screen.
+       + By Kumi Tanioka (谷岡 久美): "Floating Dream", "Comforting Memories" and "An Ordinary Day":
+           - "Floating Dream" plays in the jagged peaks and lush caves biomes.
+           - "Comforting Memories" plays in the grove biome.
+           - "An Ordinary Day" plays in the snowy slopes, dripstone caves and lush caves biomes.
+
 ### Particles
    * Added 13 new particle types: `dripping_dripstone_lava`, `dripping_dripstone_water`, `electric_spark`, `falling_dripstone_lava`, `falling_dripstone_water`, `falling_spore_blossom`, `glow`, `glow_squid_ink`, `scrape`, `snowflake`, `spore_blossom_air`, `wax_off` and `wax_on`.
 
