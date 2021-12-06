@@ -3,6 +3,7 @@
 
 ### Drowned
    * Now have a chance of dropping a copper ingot instead of a gold ingot.
+   * Now can spawn in water levels inside dripstone caves.
 
 ### Foxes
    * Eat glow berries
