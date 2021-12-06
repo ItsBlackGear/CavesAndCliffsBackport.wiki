@@ -1,5 +1,10 @@
 [Home](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki)
 
+**Gameplay**
+* Changes
+* Compatibilities
+* Configs
+
 **Blocks**
 * Dripstone Blocks
 * [Amethyst Blocks](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Amethyst-Blocks)
@@ -16,7 +21,12 @@
 **Items**
 * Raw Items
 * Spyglass
+* Amethyst Shards
 
-**Accessibility**
-* Compatibilities
-* Configs
+**Entities**
+* Axolotl
+* Glow Squid
+* Goat
+
+**World Generation**
+* Amethyst Geodes
