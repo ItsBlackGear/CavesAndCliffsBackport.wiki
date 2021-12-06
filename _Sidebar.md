@@ -2,7 +2,7 @@
 
 **Blocks**
 * Dripstone Blocks
-* Amethyst Blocks
+* [Amethyst Blocks](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Amethyst-Blocks)
 * Raw Blocks
 * Candles
 * Deepslate
