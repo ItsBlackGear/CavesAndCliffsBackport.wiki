@@ -15,3 +15,7 @@
 * [World Generation](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Changes---World-Generation)
 * [Gameplay](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Changes---Gameplay)
 * [General](https://github.com/ItsBlackGear/CavesAndCliffsBackport/wiki/Changes---General)
+
+**Other**
+* Compatibilities
+* Configurations
